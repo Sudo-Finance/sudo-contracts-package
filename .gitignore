@@ -1,0 +1,11 @@
+.vscode/
+.idea/
+sui.log.*
+build/
+**/node_modules/
+node_modules
+deployments-testnet.json
+**/*.log
+.metals/
+.DS_Store
+

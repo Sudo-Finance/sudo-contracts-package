@@ -1,0 +1,702 @@
+{
+  "sudo_core": {
+    "package": "0xc44d97a4bc4e5a33ca847b72b123172c88a6328196b71414f32c3070233604b2",
+    "upgraded_package": "0x4d25da1d1066515f2f4e18f120fe82ec3f99eb781c1d7f7ebd0eec385ae185c5",
+    "upgrade_cap": "0x2092387c072fe18f91b57b9dde362f758259ee88d993a5faf569b4f2eb288b12",
+    "admin_cap": "0x0b4183c84de542c6f9623acd521294ea7e8205a2a7a23f4fac97e964fe4da30e",
+    "market": "0x4d753c2c69109cbeb806393956cfeba28d832354a37d59d9a019ee580f82893d",
+    "slp_metadata": "0xaa1c21d59252f4b790faf9ab1c3a9fac5be59b612688c0ec2e24807d6cf9f626",
+    "rebase_fee_model": "0x6a8155a022568162d535ffa81e3fc21e31a1efecdb3a878eb44e42e84f36eb66",
+    "referrals_parent": "0xf6868426dcee6eed70cee371ec78bfb8216bad66ae782ab2dbf989fce7b5d435",
+    "vaults_parent": "0x5e288c9acbb8746bb22f5d5c3af5e0ba6a7bf04fb276772c1035004f6ca98f37",
+    "symbols_parent": "0xd2484f9d647fa9317e8cd4dfad4a0b4628289ac3564746e39632feb24abe3a60",
+    "positions_parent": "0x490847e3109c8b5be2a9a143ae5789a311658f77a3df3730eac5e993ee59e585",
+    "orders_parent": "0x6084377e6a7eb77c6bcc18e8f2af8a46708af87e98aff448a44e46d7c5afd31a",
+    "vaults": {
+      "sui": {
+        "weight": "70000000000000000",
+        "reserving_fee_model": "0x06420378d3b4bdba8d5afc2f88d33b7c7640aa14330c35f14c9874289147f15b"
+      },
+      "usdc": {
+        "weight": "0",
+        "reserving_fee_model": "0x75183cd63566bf3ef9c5d1ec790a28e5b0a75a0901a33b48e1e8423a62a6eb9d"
+      },
+      "usdt": {
+        "weight": "0",
+        "reserving_fee_model": "0xbb09fbc5c2103ffcde3c589463c700b7c6cd2c2a462429c6b5fd147c7b1aba4f"
+      },
+      "afSui": {
+        "weight": "12500000000000000",
+        "reserving_fee_model": "0x94243eff61204c6afb510639de396217dbbc0cc838626ce7ae8ab7aa9b30a020"
+      },
+      "vSui": {
+        "weight": "12500000000000000",
+        "reserving_fee_model": "0xc02335751b486792862e2d04402f64296442e104e2ee79e1ef9a56f038a2cd2e"
+      },
+      "buck": {
+        "weight": "2000000000000000",
+        "reserving_fee_model": "0xb5bfc5231b21059123fd4c0bdb39af025ec3025683d43fe23e05cf792bcbc8b8"
+      },
+      "nusdc": {
+        "weight": "2000000000000000",
+        "reserving_fee_model": "0xc9f2c56c85589ce19d58a55097234df845fca075a902c4b912d36ba5d21b32de"
+      },
+      "suiEth": {
+        "weight": "0",
+        "reserving_fee_model": "0xd0d0b5076dd61ff70205a2f38d3abc6d18974b0ef524bb2dc7631371b5090b8c"
+      },
+      "ausd": {
+        "weight": "1000000000000000",
+        "reserving_fee_model": "0xcf5fcdd8fc9d295f1d44ba68a0b74350fe8191ee6b367dfa8c103c5ebc6f80c0"
+      }
+    },
+    "symbols": {
+      "long_sui": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "nusdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "ausd"
+        ],
+        "funding_fee_model": "0xa7bda649da193d7fc92fe61d02f07ec25190a3a047365370d171179834557de1",
+        "position_config": "0xf16aabb057f5d8ca03f89419daca4257c70e7965f23544c63307ad97d0171fe9"
+      },
+      "short_sui": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "nusdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "ausd"
+        ],
+        "funding_fee_model": "0x375e86909201557cb8abd41fa6a5420b3a134c50bfb8e5e8c7ec7e72032fea03",
+        "position_config": "0x29dc603e29e5f35a28987b3b6a461832b1ee0c7ddfc9eec9e276bf21bf3925e2"
+      },
+      "long_cetus": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x940890684c07b9b994aa706c98bed0809f10bc8b45928927a01cb4057ca5741e",
+        "position_config": "0x0ea27edfd5bdf778a9190803a868b0469fb5a592531cde74aa11c791588c9640"
+      },
+      "short_cetus": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x30d830d4f3dd25529f80721f60f07c647882c67c1d967aa287fbd7eb83f3c7b7",
+        "position_config": "0xbf0ea4cb5e24de215cb83a76fff3f0071e34f916f89f70ca1cd0943f818e632e"
+      },
+      "long_tia": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xd4ded49575b966652eee2947a4078df56babfb66cc27bb8a248dbac714e2d49c",
+        "position_config": "0xac9e8e53906e51d0ba286a4db8ee2a2a4c7c50c3b1689fabacb32482aa2ef54c"
+      },
+      "short_tia": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x4bafb53187f78ff6ead25f0507c4c071a0502ac74366aa03dd49fc13edf5177b",
+        "position_config": "0xb22a5641631cb41ee1965b569a84a38490c5b7920ffc0e50bf814c6dea2b9188"
+      },
+      "long_w": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xd8d604c139189f8091f4c2570228759c189019c6b4c5703e36136d9c810478ee",
+        "position_config": "0xdbf5cbb616466e8a1075eaec0a761d27820ebf87af084f50b1e1225bc27814f8"
+      },
+      "short_w": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x65132effa376785b8259b5679093bd6b425b0a252416ca133bfb53cdef75f5f7",
+        "position_config": "0xabe745b40968d1b8ad8347c5c64973a70e6e5e51701de561c5dd763118b15e8e"
+      },
+      "long_btc": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xe069554aaa52d9c817cff69e694ad260db166402f6b2e2c34e2ddc32a3f517ab",
+        "position_config": "0x05dcc85ccb2373769daf609222b6c5e9c9e044ee9cf06c693b3d52706d9e353a"
+      },
+      "short_btc": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x858c25a2cd835af80fbadf4038bd921920980d9dfa46284fb7290222e3226d8e",
+        "position_config": "0x8a2b02a9c5f83b575a5ead5a384e0c03dd6d0dc4be66eeffa72cdbf05595354a"
+      },
+      "long_eth": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x86ddf1808299e47d830dcada590549634ec500ac16a44c11bf3ff71554dd32bd",
+        "position_config": "0xb77069624c1bd4490796a3845d9b38e71fbd18c2466cee150f4f7994c499fdf2"
+      },
+      "short_eth": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xdf83227866bf9909ef4f8e68cd10c486f46bf4095a7f6dc068e4904d57b13628",
+        "position_config": "0x65a1fadd23a517677d1b5c8d9011c3491d8ca063b692b4a5f0f196f27f6f566c"
+      },
+      "long_sol": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x7fe12e9a885145aef1f9455690eb36431a0b661aebcb10eb83f75a3d6f16a8cb",
+        "position_config": "0xe5c13e22f55070f7b766ac02ddc897829dd911189654cdb4bcce0351e751cfc6"
+      },
+      "short_sol": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xa32e3d38ec21a3d6784f93c532813b0054efcc25055daa30351048629f31c59f",
+        "position_config": "0x14cb89dadf7cd1f80de22a2e6a29b2742be9775d6303d42dc1c900bb5fd68106"
+      },
+      "long_xrp": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x81fd517288729b3037ef72e91ca81113a6eae0a22a55b3eb47391bc190d98cd6",
+        "position_config": "0xc9dc75c9f6b85cd06764b828d3c462757a606efc3f0553018e2894af2fd239db"
+      },
+      "short_xrp": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x532bc45f86c887bf4523ee6b29df3ecc88ed3217cdafe68c5c9473de03f2a7a3",
+        "position_config": "0x0315fa104d694b9289e8887e4f60fad3e22264918560a9a5d26d60c9d3b9fa41"
+      },
+      "long_doge": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xc8726ab06b575a2c7c1c6d089867e512b6816ea1288a1fd54d40628ca17b410c",
+        "position_config": "0x23cdf63650b81ca8756e429bc01d20607d9171476be47dcf5710366b1e06808e"
+      },
+      "short_doge": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x2061d0cdd96612a7d5dc81b9d0cfee8820a056ce351294750cdf44d1d1a32aa6",
+        "position_config": "0x23dec742fab6f4b7de4668eabd7daf3dae4e59c790ffef3f709cd0a3cdfc0914"
+      },
+      "long_deep": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x7e4e81e65ef4b8e1980a2ae74988ebfb7fa10a8b8620b209cc3f1b1fd3e8b88a",
+        "position_config": "0xfdd441c5241259fce23ad697eae93b0451d1dce3e8488e32cac4b60a27cf067d"
+      },
+      "short_deep": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x0bbec3552918ee8a0da44c75235cfc801e84e6871e7eb8356d2989b709cdeea0",
+        "position_config": "0x48c3ffce25bdebefffc61fce92add205106e28515ef10b9ece46405edb6be39d"
+      },
+      "long_trump": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0x97f92c752dbb613e46cf0458a250ffce14106824a57605eaf66cf111be69efef",
+        "position_config": "0xb5b04ac4c2e3859d69ea5081c4e2fd0263fef2acdc11b986b42c6fc06e5f9ae1"
+      },
+      "short_trump": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "vSui",
+          "afSui",
+          "buck",
+          "nusdc",
+          "suiEth",
+          "ausd"
+        ],
+        "funding_fee_model": "0xa6c1356036e0775c5c2761acdcf14a283f386a3343c250d13c279700658b1075",
+        "position_config": "0x3fe5640be854148b6fa3610c3f3a4369ea26cd1370f355c753134e0ddc0d7d0d"
+      },
+      "long_aptos": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x62ab98bda27321a8ea71e828b209002ebbec86f741c37fdc9e46426c6fb6ddce",
+        "position_config": "0x43648b030ead3f3465c9062d0b2612e15415f92d243c668756dec3010d69bf4b"
+      },
+      "short_aptos": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x83a1c829c1020f3877765b1a0fa20cd66a6448ea6fe913db09228b7e0322bc01",
+        "position_config": "0x51cf4b9e498546e391586ea8093af2d2bbb7af897dcdab803c2ba142633f7906"
+      },
+      "long_ns": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x770404b49ab3f17519a0e79051dc899a469f96e65c586baeba8aca475d7d7e98",
+        "position_config": "0x5277f074a02ee29b99a2e149ff634487a17355c70363fadba343b746262f9cfb"
+      },
+      "short_ns": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0x02262f09c9197f6be6d4d8fd842ce6bb6793385c7b22b4251c9ea8d8e456d0c2",
+        "position_config": "0x56a0eced0f34ff3a68e33e0a159165e9af89944880a45b7a9cdd028dd9eb14df"
+      },
+      "long_wal": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0xe791e2f0a51e16ca94f179c26409eedcd6c8e61af8dec9a2066899b70ce008d5",
+        "position_config": "0x9bd3ae161812d66308a2d8a60c0252dca97a81717775fa61ef162478901317d7"
+      },
+      "short_wal": {
+        "supported_collaterals": [
+          "sui",
+          "usdc",
+          "usdt",
+          "afSui",
+          "vSui",
+          "ausd",
+          "nusdc",
+          "suiEth",
+          "buck"
+        ],
+        "funding_fee_model": "0xf1bba3ed3493865a47e4c6a2bbcc381bdccf1bcf3dac5c58cfe1c4fa0c2361ff",
+        "position_config": "0xb349e22dcf00fc27703ff50a14379e4786d287ef047685911f565762322887b1"
+      }
+    }
+  },
+  "pyth_feeder": {
+    "package": "0x04e20ddf36af412a4096f9014f4a565af9e812db9a05cc40254846cf6ed0ad91",
+    "state": "0x1f9310238ee9298fb703c3419030b35b22bb1cc37113e3bb5007c99aec79e5b8",
+    "wormhole": {
+      "package": "0x5306f64e312b581766351c07af79c72fcb1cd25147157fdc2f8ad76de9a3fb6a",
+      "state": "0xaeab97f96cf9877fee2883315d459552b2b921edc16d7ceac6eab944dd88919c"
+    },
+    "feeder": {
+      "sui": "0x801dbc2f0053d34734814b2d6df491ce7807a725fe9a01ad74a07e9c51396c37",
+      "usdc": "0x5dec622733a204ca27f5a90d8c2fad453cc6665186fd5dff13a83d0b6c9027ab",
+      "nusdc": "0x5dec622733a204ca27f5a90d8c2fad453cc6665186fd5dff13a83d0b6c9027ab",
+      "usdt": "0x985e3db9f93f76ee8bace7c3dd5cc676a096accd5d9e09e9ae0fb6e492b14572",
+      "tsla": "0x0cd04841630005acd2dc69327d727bd2e0beec93864192c2df8b21be5e83d176",
+      "cetus": "0x24c0247fb22457a719efac7f670cdc79be321b521460bd6bd2ccfa9f80713b14",
+      "tlt": "0xc88b9d2473c704c7f39f6578de2815228b9b9cdb1dbc4c2e3712059b51b1e901",
+      "meta": "0x7a18f584f7cd796580be48e0477a9c0365945b322dba8aca9694422c94131a30",
+      "govt": "0x5a5e21fefb58661e74e4f7176b5edc4e307f8a33791abeafa0069be9fe010365",
+      "bonk": "0x522604e79154b72ac74c077a2ad4fe13f89832f9f3dd644e60f9515c2c91d076",
+      "aapl": "0xbfb58110d7b5f36c396052738d911682d49ad94c6ded1d09c715038ea2eb596a",
+      "coin": "0x6e32f44304fa276b2ef6cad1f3b5dd898f04e213c22291b70f76812064b566ab",
+      "mstr": "0xed6b8cf204372b19ca704db7ebdf0a88f2c9a352f5781565ccf47ada85a9d29b",
+      "nvda": "0x55a1832480364f28532412bf14bad45f5ed156ff9b78bf15d317c26aa0fd2a82",
+      "navx": "0x5b117a6a2de70796bffe36495bad576b788a34c33ca0648bd57852ead3f41e32",
+      "tia": "0xfa3d517e6ae2647708313f811fe7f481f8254cd738073e3e23dfca3b578c21d2",
+      "w": "0xd2e6ed72dcd8922164e1aa833ff39077cf01cb55b41a37324e8baccf93b1be9d",
+      "amc": "0x2c8a1ca20998971e36a3031bfbd9df40067387a6077f8f9af58d95ba311db6bf",
+      "gme": "0xd636a14b206a1d57190385735b980f0f26fdfa507cde63746ea621ce8fafd150",
+      "afSui": "0xd779885c5246357e24cbde7348f2d81f756d9650975c02d81346b15d8b557ebf",
+      "vSui": "0xf3bc79117acc3636d57778d9d0f83a871df1b7a53eb61fe893ff108d9664ec8b",
+      "fud": "0x4531c3ed0d22f21f5fce882905372006c9aafa30f01db03b789e95a6c50de7b2",
+      "buck": "0x3ef821a54dbdfe3f211b2ff7261dea0f0330c72fd292422ce586e21f43809a56",
+      "sol": "0x9d0d275efbd37d8a8855f6f2c761fa5983293dd8ce202ee5196626de8fcd4469",
+      "btc": "0x9a62b4863bdeaabdc9500fce769cf7e72d5585eeb28a6d26e4cafadc13f76ab2",
+      "eth": "0x9193fd47f9a0ab99b6e365a464c8a9ae30e6150fc37ed2a89c1586631f6fc4ab",
+      "suiEth": "0x9193fd47f9a0ab99b6e365a464c8a9ae30e6150fc37ed2a89c1586631f6fc4ab",
+      "doge": "0xd59a5f5173424ba725a7d033d86f2eadf2745f87a908bd27e1d27339eff598ce",
+      "xrp": "0x93bfda25cb6b1653a9c769e8216014bd2c06997f3edb479566761fbf2abf6ac2",
+      "ausd": "0x94ef89923e7beccd4a52043a9451a87c614684b847426fb5fd76faa8cb1e907f",
+      "deep": "0x8c7f3a322b94cc69db2a2ac575cbd94bf5766113324c3a3eceac91e3e88a51ed",
+      "trump": "0xd0835474be8cfcc7be4e02fc1bcd85dbdf11a54d061edc302e611ca304f57b14",
+      "melania": "0x5703251a050084aa309e7c4e3e09e2f3817e9d419aeb65b362acd8db6ea3f5d7",
+      "aptos": "0x7c5b7837c44a69b469325463ac0673ac1aa8435ff44ddb4191c9ae380463647f",
+      "ns": "0xc6352e1ea55d7b5acc3ed690cc3cdf8007978071d7bfd6a189445018cfb366e0",
+      "wal": "0xeb7e669f74d976c0b99b6ef9801e3a77716a95f1a15754e0f1399ce3fb60973d"
+    }
+  },
+  "coins": {
+    "sui": {
+      "decimals": 9,
+      "module": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+      "metadata": "0x9258181f5ceac8dbffb7030890243caed69a9599d2886d957a9cb7656af3bdb3"
+    },
+    "usdc": {
+      "decimals": 6,
+      "module": "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+      "metadata": "0x4fbf84f3029bd0c0b77164b587963be957f853eccf834a67bb9ecba6ec80f189"
+    },
+    "usdt": {
+      "decimals": 6,
+      "module": "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+      "metadata": "0xfb0e3eb97dd158a5ae979dddfa24348063843c5b20eb8381dd5fa7c93699e45c"
+    },
+    "cetus": {
+      "decimals": 9,
+      "module": "0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+      "metadata": "0x4c0dce55eff2db5419bbd2d239d1aa22b4a400c01bbb648b058a9883989025da"
+    },
+    "tsla": {
+      "decimals": 8,
+      "module": "0x18cf1190e41b499d47219f12e254e2161cd1971c3448c08ba11b55e4fa772dfd::tsla::TSLA",
+      "metadata": "0xf7e12be1d762dd08cb8cfefdf08b3961433932f4924d3d27e9f6a9fdae2502a4"
+    },
+    "tlt": {
+      "decimals": 8,
+      "module": "0x7139bcd717ac62b46556fbb7108de847c9677bb0625c297a32cb29daf29ba193::tlt::TLT",
+      "metadata": "0xab90698178ebc38c79794eeecb98300d23deb0ff441cfcbe2035ec2b56bdf075"
+    },
+    "meta": {
+      "decimals": 8,
+      "module": "0x9255515cc08520f7a5232ccd6ecc1c95798b8d85804a624752ddbab64e2abc4a::meta::META",
+      "metadata": "0xe65fe0ab01272466b8bc4da1213429dba82f7ce79b98f62be2ffa4642e990eea"
+    },
+    "govt": {
+      "decimals": 8,
+      "module": "0x0e9ba9b5b517c0ee1b87bb31df86e782118e0dcab785f4070947bcc50804823c::govt::GOVT",
+      "metadata": "0xc794a70bd9ba02630db2f7d1fafc3844a5dc20080fee4644a716f9091a950161"
+    },
+    "bonk": {
+      "decimals": 5,
+      "module": "0xaa9f5bbfb58a9028cad0f21f4231eebc486bf1b84db4ebf9ba347db53840e2d5::bonk::BONK",
+      "metadata": "0x15f1643eccb274c1cffcb0df1ef12b9e87002594526f73245dd90e9b12c92300"
+    },
+    "aapl": {
+      "decimals": 8,
+      "module": "0x598aac960ae94f03a2c3c586412d39655e37805daf821b0fd176f05504e47e2d::aapl::AAPL",
+      "metadata": "0xe05fcbe26d4a402b606055d4dcb311cd9c1d188494b1c054a398371465081a6b"
+    },
+    "coin": {
+      "decimals": 8,
+      "module": "0x1cad399b1e42c6a5229ed99189bb70ff5fce3ebe708b4a6b5714cad1bca7f7cc::coin::COIN",
+      "metadata": "0x8701bfff9b10dd4ba5de8cf076a9581b5ab9c152fb9681e3ef73b5c08a7b83bb"
+    },
+    "mstr": {
+      "decimals": 8,
+      "module": "0x32ad457a75d8139943ca070c606cc0ea525ec0ac35d110994038f5fec89bfc4::mstr::MSTR",
+      "metadata": "0xc114382883f82a0d33fb37efabb9368daf52b3e11a52558a69b338fd272f9140"
+    },
+    "nvda": {
+      "decimals": 8,
+      "module": "0x57ac28c140a6cdb704d06c681b65734ce380a49e4a5490073afb4098744bc3be::nvda::NVDA",
+      "metadata": "0x0152500904d8f7bd43aa3b98336bee4a2e98f5c5baa903ac0134736ad919ead0"
+    },
+    "navx": {
+      "decimals": 9,
+      "module": "0xa99b8952d4f7d947ea77fe0ecdcc9e5fc0bcab2841d6e2a5aa00c3044e5544b5::navx::NAVX",
+      "metadata": "0xdc0e051f8aab62d5ba1816bb7a03097faeccb7546c958da571d48882fd8dd0cd"
+    },
+    "tia": {
+      "decimals": 6,
+      "module": "0x2593cf48cd5989969c6dce24e068fd4f5bd9d9b3f97dbc3c8f4a012a7a24d7c1::tia::TIA",
+      "metadata": "0xb4bf82d7e24b027df6b008b4b3b6e7647f5b41048c6330b6a1efdc938a913f1e"
+    },
+    "w": {
+      "decimals": 6,
+      "module": "0x0791c4cacb3314fb222171450742d0cb70d804924acabd8a486f4d56cc23bebd::w::W",
+      "metadata": "0xe6cc22cd66e2e2fa856f261d1e3be5e5dce8a1e90b0de2fbc41c6320a8f00324"
+    },
+    "amc": {
+      "decimals": 8,
+      "module": "0x2fc5e4eae2142815592cc1ef431a4cced43695ed4b9e20d5229c15dff56c3159::amc::AMC",
+      "metadata": "0x263ade9adb6ef94f561d401bb44f4168bde306b3c75e1e14158ea58a608c43cc"
+    },
+    "gme": {
+      "decimals": 8,
+      "module": "0x22ddfddc6229f20f14eb587cc27a9815b4e626c485fb02abfaf087333a1827da::gme::GME",
+      "metadata": "0xfeb41e43761b4bb068eab6ed0e3851488892b3438fc8e646534a13615fd6284e"
+    },
+    "afSui": {
+      "decimals": 9,
+      "module": "0xf325ce1300e8dac124071d3152c5c5ee6174914f8bc2161e88329cf579246efc::afsui::AFSUI",
+      "metadata": "0x2f9217f533e51334873a39b8026a4aa6919497b47f49d0986a4f1aec66f8a34d"
+    },
+    "vSui": {
+      "decimals": 9,
+      "module": "0x549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+      "metadata": "0xabd84a23467b33854ab25cf862006fd97479f8f6f53e50fe732c43a274d939bd"
+    },
+    "fud": {
+      "decimals": 5,
+      "module": "0x76cb819b01abed502bee8a702b4c2d547532c12f25001c9dea795a5e631c26f1::fud::FUD",
+      "metadata": "0x01087411ef48aaac1eb6e24803213e3a60a03b147dac930e5e341f17a85e524e"
+    },
+    "buck": {
+      "decimals": 9,
+      "module": "0xce7ff77a83ea0cb6fd39bd8748e2ec89a3f41e8efdc3f4eb123e0ca37b184db2::buck::BUCK",
+      "metadata": "0x0db5e20f3fc2b12e294e5474babbec1c2efd96f21663accfbcb25da99a48838a"
+    },
+    "btc": {
+      "decimals": 8,
+      "module": "0x027792d9fed7f9844eb4839566001bb6f6cb4804f66aa2da6fe1ee242d896881::coin::COIN",
+      "metadata": "0x5d3c6e60eeff8a05b693b481539e7847dfe33013e7070cdcb387f5c0cac05dfd"
+    },
+    "eth": {
+      "decimals": 8,
+      "module": "0xaf8cd5edc19c4512f4259f0bee101a40d41ebed738ade5874359610ef8eeced5::coin::COIN",
+      "metadata": "0x8900e4ceede3363bef086d6b50ca89d816d0e90bf6bc46efefe1f8455e08f50f"
+    },
+    "sol": {
+      "decimals": 8,
+      "module": "0xb7844e289a8410e50fb3ca48d69eb9cf29e27d223ef90353fe1bd8e27ff8f3f8::coin::COIN",
+      "metadata": "0x4d2c39082b4477e3e79dc4562d939147ab90c42fc5f3e4acf03b94383cd69b6e"
+    },
+    "xrp": {
+      "decimals": 6,
+      "module": "0x8592d41b28815030c40cae43bf30a3f75657e57e6028a05c1b56e5f236b1416e::xrp::XRP",
+      "metadata": "0x69004e9f9a4981fdee2f3050cf99c7d2f2a7e45b871da2cc056a850e6bf818b3"
+    },
+    "doge": {
+      "decimals": 8,
+      "module": "0xe364a361406e7ab4ea4ec17cc4840b18737dd20bd7124a82130aa21422b8fc20::doge::DOGE",
+      "metadata": "0xf3da270f549dd26d1d2dd251961d46919d3abb3044a98ef0fd7dd914d3cc9159"
+    },
+    "nusdc": {
+      "decimals": 6,
+      "module": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+      "metadata": "0x69b7a7c3c200439c1b5f3b19d7d495d5966d5f08de66c69276152f8db3992ec6"
+    },
+    "suiEth": {
+      "decimals": 8,
+      "module": "0xd0e89b2af5e4910726fbcd8b8dd37bb79b29e5f83f7491bca830e94f7f226d29::eth::ETH",
+      "metadata": "0x89b04ba87f8832d4d76e17a1c9dce72eb3e64d372cf02012b8d2de5384faeef0"
+    },
+    "ausd": {
+      "decimals": 6,
+      "module": "0x2053d08c1e2bd02791056171aab0fd12bd7cd7efad2ab8f6b9c8902f14df2ff2::ausd::AUSD",
+      "metadata": "0xc72215e72d16005840180ca3b26f20c9ca3c59d6516c8eea9846e8aa8ce9d6b5"
+    },
+    "deep": {
+      "decimals": 6,
+      "module": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+      "metadata": "0x6e60b051a08fa836f5a7acd7c464c8d9825bc29c44657fe170fe9b8e1e4770c0"
+    },
+    "trump": {
+      "decimals": 6,
+      "module": "0xbac9a286efdb3520c76c2cbff789ad42c0834c857c3a249915b10d8b5bf8afac::trump::TRUMP",
+      "metadata": "0xdea3d7c4b12833a89edd5f04921e800a6e34f9e8256dc514979855d5084212ba"
+    },
+    "melania": {
+      "decimals": 6,
+      "module": "0x4fd81bee7b8e550aa25f8cceef1e29dc7390b2bf318e262509586a4a534c648e::melania::MELANIA",
+      "metadata": "0xe21acd598f6f4275d961e2712493127cab7697f4bc04066385d021221ffb061f"
+    },
+    "ns": {
+      "decimals": 6,
+      "module": "0x5145494a5f5100e645e4b0aa950fa6b68f614e8c59e17bc5ded3495123a79178::ns::NS",
+      "metadata": "0x279adec041f8ec5c2d419abf2c32713ae7930a9a3a1ff244c88e5ceced40db6e"
+    },
+    "aptos": {
+      "decimals": 8,
+      "module": "0x3a5143bb1196e3bcdfab6203d1683ae29edd26294fc8bfeafe4aaa9d2704df37::coin::COIN",
+      "metadata": "0xc969c5251f372c0f34c32759f1d315cf1ea0ee5e4454b52aea08778eacfdd0a8"
+    },
+    "wal": {
+      "decimals": 9,
+      "module": "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+      "metadata": "0xcf8a31804ae40cb3e7183fe57320f87467a7750d4fa701bca1ffbb1edd37781e"
+    }
+  }
+}

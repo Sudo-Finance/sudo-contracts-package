@@ -1,0 +1,14 @@
+[package]
+name = "sudo-bonk"
+version = "0.0.1"
+published-at = "0x0"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "mainnet-v1.13.2"
+
+[addresses]
+sudo_bonk = "0x0"
+std = "0x1"
+sui = "0x2"
